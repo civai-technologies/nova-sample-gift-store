@@ -27,7 +27,7 @@ cp server/node/.env.example server/node/.env
 
 Set `VUE_APP_NOVA_PRODUCT_ID` to your product id. Set `PAYSTACK_SECRET_KEY` to your Nova API key. The backend proxies to:
 
-`https://api.nova.civai.co/api/payments/compat/paystack`
+`https://nova-api.civai.co/api/payments/compat/paystack`
 
 ## Run
 
@@ -47,4 +47,4 @@ Checkout redirects buyers to Nova **hosted pay** (`authorization_url`) for bank 
 
 ## Flutterwave
 
-Same flow with `PAYSTACK_BASE_URL=https://api.nova.civai.co/api/payments/compat/flutterwave` and Flutterwave-shaped paths on the proxy if you adapt `server.js` routes.
+Same flow with `PAYSTACK_BASE_URL=https://nova-api.civai.co/api/payments/compat/flutterwave` and Flutterwave-shaped paths on the proxy if you adapt `server.js` routes.
